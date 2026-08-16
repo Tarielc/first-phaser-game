@@ -13,3 +13,11 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+#game-container{
+    border: 5px solid brown;
+}
+
+h1{
+    text-align: center;
+}
